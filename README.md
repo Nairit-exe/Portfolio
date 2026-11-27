@@ -29,7 +29,7 @@ The website has a modern dark-themed design with purple and blue accents.
 
 ## 🌍 Live Website
 
-🔗 [**Visit My Portfolio**](https://nairit-exe.github.io/PORTFOLIO/)**
+🔗 [**Visit My Portfolio**](https://nairit-exe.github.io/PORTFOLIO/)
 
 ---
 
