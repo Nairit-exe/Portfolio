@@ -35,5 +35,4 @@ The website has a modern dark-themed design with purple and blue accents.
 
 ⭐ Thank you for visiting my repository!
 
-**Made with ❤️ by Nairit Naik**
 
